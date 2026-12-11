@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8f211d">
+  <meta name="description" content="Pesan makanan lezat dan pedas dari Mako Bowl. Rice bowl, ceker dower, kwetiau goreng, dan lainnya.">
+  <title>Mako Bowl — Makanan Enak, Harga Bersahabat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline">Lagi lapar? Belum makan pedas? Mampir aja ke Mako Bowl! 🌶️</div>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Mako Bowl beranda">
+      <span class="brand-mark">🍲</span>
+      <span><strong>MAKO</strong><small>BOWL</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#beranda">Beranda</a>
+      <a href="#menu">Menu</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <button class="cart-head" id="openCart" aria-label="Buka keranjang">
+      <span>🛒</span><span class="cart-label">Keranjang</span><b id="cartCount">0</b>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> MASAKAN RUMAHAN • RASA JUARA</span>
+        <h1>Lagi lapar?<br><em>Makan enak</em><br>nggak harus mahal.</h1>
+        <p>Nikmati rice bowl, camilan pedas, dan menu favorit lainnya dari Mako Bowl. Dibuat dengan penuh rasa untuk bikin harimu lebih istimewa.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">Lihat Menu <span>→</span></a>
+          <a class="btn btn-light" href="#tentang">Kenal Kami</a>
+        </div>
+        <div class="hero-note"><span>⭐</span><span><strong>Rasa rumahan, harga bersahabat</strong><small>Mulai dari Rp10.000</small></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-wrap">
+          <img src="images/rice-bowl-teriyaki.jpg" alt="Rice Bowl Teriyaki Mako Bowl">
+        </div>
+        <div class="floating-card"><span>🔥</span><div><strong>Favorit pelanggan</strong><small>Enak, praktis, dan mengenyangkan</small></div></div>
+        <div class="hero-stamp">DIBUAT<br>DENGAN<br>HATI ♡</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>🍳</span><p><strong>Dimasak fresh</strong><small>Dibuat saat dipesan</small></p></div>
+      <div><span>💛</span><p><strong>Harga bersahabat</strong><small>Enak tanpa bikin boros</small></p></div>
+      <div><span>🌶️</span><p><strong>Bisa pedas</strong><small>Pas untuk pencinta pedas</small></p></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow">PILIHAN DARI DAPUR KAMI</span><h2>Menu yang bikin <em>ngiler</em></h2><p>Pilih menu favoritmu, lalu masukkan ke keranjang.</p></div>
+        <span class="menu-count" id="menuCount">6 menu tersedia</span>
+      </div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="Semua">Semua Menu</button>
+        <button class="filter" data-filter="Rice Bowl">Rice Bowl</button>
+        <button class="filter" data-filter="Pedas">Menu Pedas</button>
+        <button class="filter" data-filter="Makanan">Makanan Lain</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo-band">
+      <div class="promo-icon">🌶️</div>
+      <div><span>BUAT HARI INI LEBIH NIKMAT</span><h2>Sudah tahu mau makan apa?</h2><p>Pesan sekarang, kami siap menyiapkan menu favoritmu.</p></div>
+      <a href="#menu" class="btn btn-yellow">Pilih Menu <span>→</span></a>
+    </section>
+
+    <section class="about-section section-pad" id="tentang">
+      <div class="about-image"><img src="images/banner-menu.jpg" alt="Menu Mako Bowl"></div>
+      <div class="about-copy"><span class="eyebrow">CERITA DAPUR KAMI</span><h2>Rasa rumahan,<br><em>dibuat sepenuh hati.</em></h2><p>Mako Bowl hadir untuk menemani waktu makanmu dengan pilihan menu yang lezat dan harga yang ramah di kantong. Dari rice bowl sampai menu pedas, selalu ada yang cocok untuk dinikmati.</p><div class="about-points"><span>✓ Pilihan menu beragam</span><span>✓ Harga ramah di kantong</span><span>✓ Pemesanan praktis via WhatsApp</span></div></div>
+    </section>
+
+    <section class="contact-section section-pad" id="kontak">
+      <div><span class="eyebrow">ADA PERTANYAAN?</span><h2>Yuk, ngobrol dengan<br><em>Mako Bowl.</em></h2><p>Hubungi kami untuk pemesanan dan informasi menu.</p></div>
+      <div class="contact-card">
+        <div class="contact-icon">☏</div><div><small>WHATSAPP PEMESANAN</small><strong>085381026074</strong><a href="https://wa.me/6285381026074" target="_blank" rel="noopener">Chat WhatsApp →</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand brand-footer" href="#beranda"><span class="brand-mark">🍲</span><span><strong>MAKO</strong><small>BOWL</small></span></a>
+    <p>Terima kasih sudah mendukung usaha kami. Selamat menikmati! ♡</p>
+    <small>© <span id="year"></span> Mako Bowl. Dibuat dengan ❤️</small>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja">
+    <div class="drawer-head"><div><span class="eyebrow">PESANANMU</span><h2>Keranjang <em>Belanja</em></h2></div><button class="close-btn" id="closeCart" aria-label="Tutup">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom">
+      <div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div>
+      <p class="cart-hint">Ongkos kirim (jika ada) dikonfirmasi melalui WhatsApp.</p>
+      <button class="btn btn-primary btn-full" id="checkoutButton">Lanjut Checkout <span>→</span></button>
+    </div>
+  </aside>
+
+  <section class="checkout-modal" id="checkoutModal" aria-label="Form checkout">
+    <div class="checkout-box">
+      <div class="drawer-head"><div><span class="eyebrow">SEDIKIT LAGI SELESAI</span><h2>Data <em>Pemesanan</em></h2></div><button class="close-btn" id="closeCheckout" aria-label="Tutup">×</button></div>
+      <form id="checkoutForm">
+        <label>Nama lengkap<input name="name" required placeholder="Masukkan nama kamu"></label>
+        <label>Nomor WhatsApp<input name="phone" required inputmode="tel" placeholder="Contoh: 081234567890"></label>
+        <label>Jenis pesanan<select name="delivery"><option value="Diambil sendiri">Ambil sendiri</option><option value="Diantar">Diantar</option></select></label>
+        <label>Alamat / lokasi<textarea name="address" rows="2" placeholder="Isi alamat jika memilih diantar"></textarea></label>
+        <label>Catatan pesanan<textarea name="notes" rows="2" placeholder="Contoh: sambal dipisah, tidak pedas"></textarea></label>
+        <div class="checkout-total"><span>Total sementara</span><strong id="checkoutTotal">Rp0</strong></div>
+        <p class="cart-hint">Pesanan akan dikirim ke WhatsApp untuk konfirmasi. Pembayaran dan ongkir dikonfirmasi langsung oleh admin.</p>
+        <button class="btn btn-primary btn-full" type="submit">Kirim Pesanan via WhatsApp ↗</button>
+      </form>
+    </div>
+  </section>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
